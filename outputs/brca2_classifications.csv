@@ -1,0 +1,10 @@
+Classification,Count,Percent
+Conflicting classifications of pathogenicity,5769,26.44025849030661
+Pathogenic,5033,23.067051652229708
+Likely benign,4993,22.883725193638572
+Uncertain significance,4354,19.95508501764517
+Benign,796,3.6481965259636095
+Likely pathogenic,384,1.7599340024749073
+Pathogenic/Likely pathogenic,373,1.7095192263623449
+Benign/Likely benign,116,0.531646729914295
+Uncertain significance/VUS-high,1,0.004583161464778404
