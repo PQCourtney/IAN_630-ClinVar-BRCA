@@ -1,0 +1,7 @@
+Processing stage,Count
+Initial BRCA records,75812
+GRCh38 records,37506
+Records without usable germline classification,2103
+Classified records,35403
+BRCA1 classified records,13584
+BRCA2 classified records,21819
